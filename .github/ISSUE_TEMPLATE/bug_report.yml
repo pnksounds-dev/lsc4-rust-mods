@@ -1,0 +1,62 @@
+name: Bug report
+description: Report a problem with the LSC4 Rust mods
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. These mods are a work in progress built during the initial Rust-port development, so precise reproduction details help a lot.
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Which mod or area is affected?
+      options:
+        - Project IV6
+        - PNK-IVDents
+        - MODS menu / framework
+        - Integration / build
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected instead.
+      placeholder: Tell us what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+      description: Numbered steps are best. Include where you were, what vehicle/weapon/menu you used, and any relevant settings.
+      placeholder: |
+        1. Start the game...
+        2. Enable...
+        3. Go to...
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Viewer build or commit
+      description: The LSC4 viewer build, commit, or package version you were using.
+      placeholder: Example: play build 97fdc5632d
+    validations:
+      required: false
+  - type: textarea
+    id: config
+    attributes:
+      label: Configuration
+      description: Were iv6.ini or ivdents.ini stock or modified? Paste relevant values if modified.
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, screenshots, or video
+      description: Paste relevant log output or links to evidence here.
+    validations:
+      required: false

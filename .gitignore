@@ -1,0 +1,6 @@
+/dist/
+/target/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
